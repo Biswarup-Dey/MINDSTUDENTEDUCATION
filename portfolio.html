@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Student Portfolio | Mind Student Education"
+    >
+
+    <title>My Portfolio | Mind Student Education</title>
+
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Portfolio CSS -->
+
+    <link
+        rel="stylesheet"
+        href="portfolio.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- Brand -->
+
+        <a
+            href="index.html"
+            class="sidebar-brand"
+        >
+
+            <img
+                src="logo.png"
+                alt="Mind Student Education"
+            >
+
+
+            <div>
+
+                <strong>
+                    MIND
+                </strong>
+
+                <span>
+                    STUDENT EDUCATION
+                </span>
+
+            </div>
+
+        </a>
+
+
+
+        <!-- Navigation -->
+
+        <nav class="sidebar-nav">
+
+
+            <div class="nav-section">
+
+                <span class="nav-title">
+                    MAIN
+                </span>
+
+
+                <a
+                    href="dashboard.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        ▦
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="notes.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        ▤
+                    </span>
+
+                    <span>
+                        Notes
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="tests.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        ✓
+                    </span>
+
+                    <span>
+                        Tests
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="results.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        ↗
+                    </span>
+
+                    <span>
+                        Results
+                    </span>
+
+                </a>
+
+            </div>
+
+
+
+            <div class="nav-section">
+
+                <span class="nav-title">
+                    PERSONAL
+                </span>
+
+
+                <a
+                    href="portfolio.html"
+                    class="nav-item active"
+                >
+
+                    <span class="nav-icon">
+                        ◉
+                    </span>
+
+                    <span>
+                        My Portfolio
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="updates.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        !
+                    </span>
+
+                    <span>
+                        Updates
+                    </span>
+
+                    <span class="notification-dot"></span>
+
+                </a>
+
+            </div>
+
+        </nav>
+
+
+
+        <!-- Sidebar Bottom -->
+
+        <div class="sidebar-bottom">
+
+
+            <a
+                href="profile.html"
+                class="nav-item"
+            >
+
+                <span class="nav-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+            <a
+                href="index.html"
+                class="nav-item logout"
+            >
+
+                <span class="nav-icon">
+                    ←
+                </span>
+
+                <span>
+                    Logout
+                </span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================
+             TOP BAR
+        ================================== -->
+
+        <header class="topbar">
+
+
+            <button
+                class="mobile-menu"
+                aria-label="Open navigation"
+            >
+                ☰
+            </button>
+
+
+            <div class="topbar-title">
+
+                <span>
+                    STUDENT PORTAL
+                </span>
+
+            </div>
+
+
+            <div class="topbar-actions">
+
+
+                <button
+                    class="notification-button"
+                    aria-label="Notifications"
+                >
+
+                    🔔
+
+                    <span class="notification-count">
+                        2
+                    </span>
+
+                </button>
+
+
+                <div class="student-profile">
+
+
+                    <div class="student-avatar">
+                        R
+                    </div>
+
+
+                    <div class="student-info">
+
+                        <strong>
+                            Rahul Sharma
+                        </strong>
+
+                        <span>
+                            Class 12 • Physics
+                        </span>
+
+                    </div>
+
+
+                    <span class="profile-arrow">
+                        ▾
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================
+             CONTENT
+        ================================== -->
+
+        <div class="content">
+
+
+            <!-- =================================
+                 PAGE HEADER
+            ================================== -->
+
+            <section class="page-header">
+
+
+                <div>
+
+                    <span class="page-label">
+                        STUDENT PROFILE
+                    </span>
+
+
+                    <h1>
+                        My Portfolio
+                    </h1>
+
+
+                    <p>
+                        Your academic journey, achievements
+                        and performance at Mind Student Education.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="download-button"
+                    id="downloadPortfolio"
+                >
+                    ↓ Download Portfolio
+                </button>
+
+            </section>
+
+
+
+            <!-- =================================
+                 STUDENT HERO
+            ================================== -->
+
+            <section class="portfolio-hero">
+
+
+                <div class="student-large-avatar">
+                    R
+                </div>
+
+
+                <div class="student-main-info">
+
+
+                    <span class="student-status">
+                        ACTIVE STUDENT
+                    </span>
+
+
+                    <h2>
+                        Rahul Sharma
+                    </h2>
+
+
+                    <p>
+                        Class 12 • Physics
+                    </p>
+
+
+                    <div class="student-details">
+
+                        <span>
+                            Student ID: MSE-12047
+                        </span>
+
+                        <span>
+                            Joined: April 2026
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="portfolio-score">
+
+
+                    <span>
+                        OVERALL PERFORMANCE
+                    </span>
+
+
+                    <strong>
+                        86%
+                    </strong>
+
+
+                    <small>
+                        Excellent
+                    </small>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 KEY STATS
+            ================================== -->
+
+            <section class="portfolio-stats">
+
+
+                <article class="portfolio-stat">
+
+                    <div class="stat-icon">
+                        ✓
+                    </div>
+
+                    <div>
+
+                        <span>
+                            TESTS COMPLETED
+                        </span>
+
+                        <strong>
+                            12
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="portfolio-stat">
+
+                    <div class="stat-icon">
+                        ↗
+                    </div>
+
+                    <div>
+
+                        <span>
+                            HIGHEST SCORE
+                        </span>
+
+                        <strong>
+                            94%
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="portfolio-stat">
+
+                    <div class="stat-icon">
+                        ★
+                    </div>
+
+                    <div>
+
+                        <span>
+                            CLASS RANK
+                        </span>
+
+                        <strong>
+                            #7
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <article class="portfolio-stat">
+
+                    <div class="stat-icon">
+                        ◷
+                    </div>
+
+                    <div>
+
+                        <span>
+                            STUDY MATERIALS
+                        </span>
+
+                        <strong>
+                            12
+                        </strong>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- =================================
+                 TWO COLUMN AREA
+            ================================== -->
+
+            <section class="portfolio-grid">
+
+
+                <!-- =================================
+                     ACADEMIC PROFILE
+                ================================== -->
+
+                <article class="portfolio-card">
+
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span class="card-label">
+                                ACADEMIC
+                            </span>
+
+                            <h2>
+                                Academic Profile
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="academic-list">
+
+
+                        <div class="academic-row">
+
+                            <span>
+                                Class
+                            </span>
+
+                            <strong>
+                                12
+                            </strong>
+
+                        </div>
+
+
+                        <div class="academic-row">
+
+                            <span>
+                                Subject
+                            </span>
+
+                            <strong>
+                                Physics
+                            </strong>
+
+                        </div>
+
+
+                        <div class="academic-row">
+
+                            <span>
+                                Academic Session
+                            </span>
+
+                            <strong>
+                                2026 – 2027
+                            </strong>
+
+                        </div>
+
+
+                        <div class="academic-row">
+
+                            <span>
+                                Tests Completed
+                            </span>
+
+                            <strong>
+                                12
+                            </strong>
+
+                        </div>
+
+
+                        <div class="academic-row">
+
+                            <span>
+                                Average Score
+                            </span>
+
+                            <strong class="highlight">
+                                86%
+                            </strong>
+
+                        </div>
+
+
+                        <div class="academic-row">
+
+                            <span>
+                                Current Rank
+                            </span>
+
+                            <strong>
+                                #7 / 42
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =================================
+                     ACHIEVEMENTS
+                ================================== -->
+
+                <article class="portfolio-card">
+
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span class="card-label">
+                                ACHIEVEMENTS
+                            </span>
+
+                            <h2>
+                                Milestones
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="achievement-list">
+
+
+                        <div class="achievement">
+
+                            <div class="achievement-icon">
+                                ★
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Top Performer
+                                </strong>
+
+                                <span>
+                                    Scored above 90% in a test
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="achievement">
+
+                            <div class="achievement-icon">
+                                ↑
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Consistent Improvement
+                                </strong>
+
+                                <span>
+                                    Improved average by 5.8%
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="achievement">
+
+                            <div class="achievement-icon">
+                                ✓
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    10+ Tests Completed
+                                </strong>
+
+                                <span>
+                                    Completed 12 assessments
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="achievement">
+
+                            <div class="achievement-icon">
+                                ◆
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Physics Excellence
+                                </strong>
+
+                                <span>
+                                    Maintained an 86% average
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- =================================
+                 RECENT PERFORMANCE
+            ================================== -->
+
+            <section class="portfolio-card performance-history">
+
+
+                <div class="card-header">
+
+                    <div>
+
+                        <span class="card-label">
+                            PERFORMANCE
+                        </span>
+
+                        <h2>
+                            Recent Test Performance
+                        </h2>
+
+                    </div>
+
+
+                    <a
+                        href="results.html"
+                        class="view-all"
+                    >
+                        View All Results →
+                    </a>
+
+                </div>
+
+
+                <div class="performance-table">
+
+
+                    <div class="table-header">
+
+                        <span>
+                            TEST
+                        </span>
+
+                        <span>
+                            DATE
+                        </span>
+
+                        <span>
+                            SCORE
+                        </span>
+
+                        <span>
+                            PERFORMANCE
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="table-row">
+
+                        <strong>
+                            Electrostatics
+                        </strong>
+
+                        <span>
+                            21 Aug 2026
+                        </span>
+
+                        <strong class="score-good">
+                            92%
+                        </strong>
+
+                        <div class="mini-progress">
+
+                            <div
+                                style="width: 92%;"
+                            ></div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="table-row">
+
+                        <strong>
+                            Units & Measurements
+                        </strong>
+
+                        <span>
+                            18 Aug 2026
+                        </span>
+
+                        <strong class="score-good">
+                            93%
+                        </strong>
+
+                        <div class="mini-progress">
+
+                            <div
+                                style="width: 93%;"
+                            ></div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="table-row">
+
+                        <strong>
+                            Kinematics
+                        </strong>
+
+                        <span>
+                            14 Aug 2026
+                        </span>
+
+                        <strong class="score-good">
+                            88%
+                        </strong>
+
+                        <div class="mini-progress">
+
+                            <div
+                                style="width: 88%;"
+                            ></div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="table-row">
+
+                        <strong>
+                            Electric Charges & Fields
+                        </strong>
+
+                        <span>
+                            09 Aug 2026
+                        </span>
+
+                        <strong class="score-average">
+                            81%
+                        </strong>
+
+                        <div class="mini-progress">
+
+                            <div
+                                style="width: 81%;"
+                            ></div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 TEACHER REMARK
+            ================================== -->
+
+            <section class="teacher-note">
+
+
+                <div class="teacher-note-icon">
+                    "
+                </div>
+
+
+                <div>
+
+                    <span>
+                        TEACHER'S NOTE
+                    </span>
+
+
+                    <p>
+                        Rahul has shown consistent improvement
+                        in Physics. Keep working on numerical
+                        problems and maintain the current level
+                        of preparation.
+                    </p>
+
+
+                    <strong>
+                        — Mind Student Education
+                    </strong>
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- Portfolio JavaScript -->
+
+<script src="portfolio.js"></script>
+
+</body>
+
+</html>

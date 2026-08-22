@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Admin Dashboard | Mind Student Education"
+    >
+
+    <title>Admin Dashboard | Mind Student Education</title>
+
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Admin CSS -->
+
+    <link
+        rel="stylesheet"
+        href="admin.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="admin-layout">
+
+
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
+
+    <aside class="admin-sidebar">
+
+
+        <!-- Brand -->
+
+        <a
+            href="admin.html"
+            class="admin-brand"
+        >
+
+            <img
+                src="logo.jpg"
+                alt="Mind Student Education"
+            >
+
+
+            <div>
+
+                <strong>
+                    MIND
+                </strong>
+
+                <span>
+                    STUDENT EDUCATION
+                </span>
+
+            </div>
+
+        </a>
+
+
+
+        <!-- Admin Label -->
+
+        <div class="admin-label">
+            ADMINISTRATION
+        </div>
+
+
+
+        <!-- Navigation -->
+
+        <nav class="admin-nav">
+
+
+            <a
+                href="admin.html"
+                class="admin-nav-item active"
+            >
+
+                <span class="nav-icon">
+                    ▦
+                </span>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a
+                href="students.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    ♙
+                </span>
+
+                <span>
+                    Students
+                </span>
+
+            </a>
+
+
+            <a
+                href="admin-notes.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    ▤
+                </span>
+
+                <span>
+                    Notes
+                </span>
+
+            </a>
+
+
+            <a
+                href="admin-tests.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    ✓
+                </span>
+
+                <span>
+                    Tests
+                </span>
+
+            </a>
+
+
+            <a
+                href="admin-results.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    ↗
+                </span>
+
+                <span>
+                    Results
+                </span>
+
+            </a>
+
+
+            <a
+                href="payments.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    ₹
+                </span>
+
+                <span>
+                    Payments
+                </span>
+
+                <span class="nav-badge">
+                    4
+                </span>
+
+            </a>
+
+
+            <a
+                href="admin-updates.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    !
+                </span>
+
+                <span>
+                    Updates
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+
+        <!-- Sidebar Bottom -->
+
+        <div class="admin-sidebar-bottom">
+
+
+            <a
+                href="admin-settings.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+
+            <a
+                href="login.html"
+                class="admin-nav-item logout"
+            >
+
+                <span class="nav-icon">
+                    ←
+                </span>
+
+                <span>
+                    Logout
+                </span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================
+         MAIN
+    ====================================== -->
+
+    <main class="admin-main">
+
+
+        <!-- =================================
+             TOPBAR
+        ================================== -->
+
+        <header class="admin-topbar">
+
+
+            <button
+                class="admin-mobile-menu"
+                id="adminMobileMenu"
+                aria-label="Open navigation"
+            >
+                ☰
+            </button>
+
+
+            <div class="admin-page-title">
+
+                <span>
+                    ADMIN PANEL
+                </span>
+
+            </div>
+
+
+            <div class="admin-topbar-right">
+
+
+                <!-- Notifications -->
+
+                <button
+                    class="admin-notification"
+                    id="notificationButton"
+                    aria-label="Notifications"
+                >
+
+                    🔔
+
+                    <span>
+                        4
+                    </span>
+
+                </button>
+
+
+
+                <!-- Admin Profile -->
+
+                <div class="admin-profile">
+
+
+                    <div class="admin-avatar">
+                        S
+                    </div>
+
+
+                    <div class="admin-profile-info">
+
+                        <strong>
+                            Sir
+                        </strong>
+
+                        <span>
+                            Administrator
+                        </span>
+
+                    </div>
+
+
+                    <span class="profile-arrow">
+                        ▾
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================
+             CONTENT
+        ================================== -->
+
+        <div class="admin-content">
+
+
+            <!-- =================================
+                 WELCOME
+            ================================== -->
+
+            <section class="admin-welcome">
+
+
+                <div>
+
+                    <span class="welcome-label">
+                        OVERVIEW
+                    </span>
+
+
+                    <h1>
+                        Good evening, Sir.
+                    </h1>
+
+
+                    <p>
+                        Here's what's happening with your
+                        students today.
+                    </p>
+
+                </div>
+
+
+                <div class="current-date">
+
+                    <span>
+                        TODAY
+                    </span>
+
+                    <strong>
+                        22 AUG 2026
+                    </strong>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 STAT CARDS
+            ================================== -->
+
+            <section class="admin-stats">
+
+
+                <!-- Total Students -->
+
+                <article class="admin-stat-card">
+
+
+                    <div class="stat-card-top">
+
+                        <span>
+                            TOTAL STUDENTS
+                        </span>
+
+                        <div class="stat-icon">
+                            ♙
+                        </div>
+
+                    </div>
+
+
+                    <strong class="stat-number">
+                        42
+                    </strong>
+
+
+                    <div class="stat-footer">
+
+                        <span class="positive">
+                            ↑ 3
+                        </span>
+
+                        <span>
+                            this month
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Active Students -->
+
+                <article class="admin-stat-card">
+
+
+                    <div class="stat-card-top">
+
+                        <span>
+                            ACTIVE STUDENTS
+                        </span>
+
+                        <div class="stat-icon green">
+                            ✓
+                        </div>
+
+                    </div>
+
+
+                    <strong class="stat-number">
+                        38
+                    </strong>
+
+
+                    <div class="stat-footer">
+
+                        <span class="positive">
+                            90.5%
+                        </span>
+
+                        <span>
+                            of all students
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Pending Payments -->
+
+                <article class="admin-stat-card payment-stat">
+
+
+                    <div class="stat-card-top">
+
+                        <span>
+                            PENDING PAYMENTS
+                        </span>
+
+                        <div class="stat-icon red">
+                            ₹
+                        </div>
+
+                    </div>
+
+
+                    <strong class="stat-number">
+                        ₹12,500
+                    </strong>
+
+
+                    <div class="stat-footer">
+
+                        <span class="negative">
+                            4 students
+                        </span>
+
+                        <span>
+                            need attention
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Tests -->
+
+                <article class="admin-stat-card">
+
+
+                    <div class="stat-card-top">
+
+                        <span>
+                            TESTS CONDUCTED
+                        </span>
+
+                        <div class="stat-icon blue">
+                            ✓
+                        </div>
+
+                    </div>
+
+
+                    <strong class="stat-number">
+                        18
+                    </strong>
+
+
+                    <div class="stat-footer">
+
+                        <span class="positive">
+                            ↑ 4
+                        </span>
+
+                        <span>
+                            this month
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- =================================
+                 MAIN DASHBOARD GRID
+            ================================== -->
+
+            <section class="admin-grid">
+
+
+                <!-- =================================
+                     RECENT ACTIVITY
+                ================================== -->
+
+                <article class="admin-card activity-card">
+
+
+                    <div class="card-header">
+
+
+                        <div>
+
+                            <span class="card-label">
+                                ACTIVITY
+                            </span>
+
+                            <h2>
+                                Recent Activity
+                            </h2>
+
+                        </div>
+
+
+                        <button
+                            class="view-all-button"
+                            id="viewActivity"
+                        >
+                            View All
+                        </button>
+
+                    </div>
+
+
+
+                    <div class="activity-list">
+
+
+                        <!-- Activity 1 -->
+
+                        <div class="activity-item">
+
+
+                            <div class="activity-icon test">
+                                ✓
+                            </div>
+
+
+                            <div class="activity-content">
+
+                                <strong>
+                                    Rahul Sharma completed a test
+                                </strong>
+
+                                <span>
+                                    Electrostatics • Score: 92%
+                                </span>
+
+                            </div>
+
+
+                            <time>
+                                12 min ago
+                            </time>
+
+                        </div>
+
+
+
+                        <!-- Activity 2 -->
+
+                        <div class="activity-item">
+
+
+                            <div class="activity-icon payment">
+                                ₹
+                            </div>
+
+
+                            <div class="activity-content">
+
+                                <strong>
+                                    Ankit Das submitted payment
+                                </strong>
+
+                                <span>
+                                    Monthly Fee • ₹2,000
+                                </span>
+
+                            </div>
+
+
+                            <time>
+                                38 min ago
+                            </time>
+
+                        </div>
+
+
+
+                        <!-- Activity 3 -->
+
+                        <div class="activity-item">
+
+
+                            <div class="activity-icon notes">
+                                ▤
+                            </div>
+
+
+                            <div class="activity-content">
+
+                                <strong>
+                                    New Physics notes uploaded
+                                </strong>
+
+                                <span>
+                                    Electrostatics • Class 12
+                                </span>
+
+                            </div>
+
+
+                            <time>
+                                1 hr ago
+                            </time>
+
+                        </div>
+
+
+
+                        <!-- Activity 4 -->
+
+                        <div class="activity-item">
+
+
+                            <div class="activity-icon student">
+                                ♙
+                            </div>
+
+
+                            <div class="activity-content">
+
+                                <strong>
+                                    New student registered
+                                </strong>
+
+                                <span>
+                                    Arjun Roy • Class 12
+                                </span>
+
+                            </div>
+
+
+                            <time>
+                                2 hrs ago
+                            </time>
+
+                        </div>
+
+
+
+                        <!-- Activity 5 -->
+
+                        <div class="activity-item">
+
+
+                            <div class="activity-icon test">
+                                ✓
+                            </div>
+
+
+                            <div class="activity-content">
+
+                                <strong>
+                                    Physics test completed
+                                </strong>
+
+                                <span>
+                                    Kinematics • 18/20
+                                </span>
+
+                            </div>
+
+
+                            <time>
+                                3 hrs ago
+                            </time>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =================================
+                     PAYMENT SUMMARY
+                ================================== -->
+
+                <article class="admin-card payment-summary-card">
+
+
+                    <div class="card-header">
+
+
+                        <div>
+
+                            <span class="card-label">
+                                FEES
+                            </span>
+
+                            <h2>
+                                Payment Summary
+                            </h2>
+
+                        </div>
+
+
+                        <a
+                            href="payments.html"
+                            class="view-all-link"
+                        >
+                            Manage →
+                        </a>
+
+                    </div>
+
+
+
+                    <!-- Payment Amount -->
+
+                    <div class="payment-total">
+
+                        <span>
+                            COLLECTED THIS MONTH
+                        </span>
+
+
+                        <strong>
+                            ₹71,500
+                        </strong>
+
+
+                        <div class="payment-progress">
+
+                            <div
+                                style="width: 85%;"
+                            ></div>
+
+                        </div>
+
+
+                        <p>
+                            85% of expected fees collected
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- Payment Breakdown -->
+
+                    <div class="payment-breakdown">
+
+
+                        <div>
+
+                            <span class="payment-dot paid"></span>
+
+                            <span>
+                                Paid
+                            </span>
+
+                            <strong>
+                                ₹71,500
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span class="payment-dot pending"></span>
+
+                            <span>
+                                Pending
+                            </span>
+
+                            <strong>
+                                ₹12,500
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span class="payment-dot overdue"></span>
+
+                            <span>
+                                Overdue
+                            </span>
+
+                            <strong>
+                                ₹4,000
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <a
+                        href="payments.html"
+                        class="payment-button"
+                    >
+                        View Payment Records →
+                    </a>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- =================================
+                 SECOND ROW
+            ================================== -->
+
+            <section class="admin-grid second-row">
+
+
+                <!-- =================================
+                     RECENT STUDENTS
+                ================================== -->
+
+                <article class="admin-card">
+
+
+                    <div class="card-header">
+
+
+                        <div>
+
+                            <span class="card-label">
+                                STUDENTS
+                            </span>
+
+                            <h2>
+                                Recent Students
+                            </h2>
+
+                        </div>
+
+
+                        <a
+                            href="students.html"
+                            class="view-all-link"
+                        >
+                            View All →
+                        </a>
+
+                    </div>
+
+
+
+                    <div class="student-table">
+
+
+                        <div class="student-table-header">
+
+                            <span>
+                                STUDENT
+                            </span>
+
+                            <span>
+                                CLASS
+                            </span>
+
+                            <span>
+                                STATUS
+                            </span>
+
+                            <span>
+                                FEE
+                            </span>
+
+                        </div>
+
+
+
+                        <!-- Student 1 -->
+
+                        <div class="student-row">
+
+                            <div class="student-name">
+
+                                <div class="table-avatar">
+                                    R
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Rahul Sharma
+                                    </strong>
+
+                                    <span>
+                                        MSE-12047
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <span>
+                                12
+                            </span>
+
+
+                            <span class="status active">
+                                Active
+                            </span>
+
+
+                            <span class="fee paid">
+                                Paid
+                            </span>
+
+                        </div>
+
+
+
+                        <!-- Student 2 -->
+
+                        <div class="student-row">
+
+                            <div class="student-name">
+
+                                <div class="table-avatar">
+                                    A
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Ankit Das
+                                    </strong>
+
+                                    <span>
+                                        MSE-12046
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <span>
+                                12
+                            </span>
+
+
+                            <span class="status active">
+                                Active
+                            </span>
+
+
+                            <span class="fee pending">
+                                Pending
+                            </span>
+
+                        </div>
+
+
+
+                        <!-- Student 3 -->
+
+                        <div class="student-row">
+
+                            <div class="student-name">
+
+                                <div class="table-avatar">
+                                    A
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Arjun Roy
+                                    </strong>
+
+                                    <span>
+                                        MSE-12045
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <span>
+                                12
+                            </span>
+
+
+                            <span class="status new">
+                                New
+                            </span>
+
+
+                            <span class="fee paid">
+                                Paid
+                            </span>
+
+                        </div>
+
+
+
+                        <!-- Student 4 -->
+
+                        <div class="student-row">
+
+                            <div class="student-name">
+
+                                <div class="table-avatar">
+                                    S
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Sneha Das
+                                    </strong>
+
+                                    <span>
+                                        MSE-12044
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+                            <span>
+                                12
+                            </span>
+
+
+                            <span class="status active">
+                                Active
+                            </span>
+
+
+                            <span class="fee overdue">
+                                Overdue
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =================================
+                     UPCOMING TESTS
+                ================================== -->
+
+                <article class="admin-card">
+
+
+                    <div class="card-header">
+
+
+                        <div>
+
+                            <span class="card-label">
+                                ASSESSMENTS
+                            </span>
+
+                            <h2>
+                                Upcoming Tests
+                            </h2>
+
+                        </div>
+
+
+                        <a
+                            href="admin-tests.html"
+                            class="view-all-link"
+                        >
+                            Manage →
+                        </a>
+
+                    </div>
+
+
+
+                    <div class="upcoming-tests">
+
+
+                        <!-- Test 1 -->
+
+                        <div class="upcoming-test">
+
+
+                            <div class="test-date">
+
+                                <strong>
+                                    25
+                                </strong>
+
+                                <span>
+                                    AUG
+                                </span>
+
+                            </div>
+
+
+                            <div class="test-info">
+
+                                <strong>
+                                    Electrostatics
+                                </strong>
+
+                                <span>
+                                    Class 12 • Physics
+                                </span>
+
+                            </div>
+
+
+                            <div class="test-students">
+                                38 students
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Test 2 -->
+
+                        <div class="upcoming-test">
+
+
+                            <div class="test-date">
+
+                                <strong>
+                                    28
+                                </strong>
+
+                                <span>
+                                    AUG
+                                </span>
+
+                            </div>
+
+
+                            <div class="test-info">
+
+                                <strong>
+                                    Current Electricity
+                                </strong>
+
+                                <span>
+                                    Class 12 • Physics
+                                </span>
+
+                            </div>
+
+
+                            <div class="test-students">
+                                38 students
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- Test 3 -->
+
+                        <div class="upcoming-test">
+
+
+                            <div class="test-date">
+
+                                <strong>
+                                    02
+                                </strong>
+
+                                <span>
+                                    SEP
+                                </span>
+
+                            </div>
+
+
+                            <div class="test-info">
+
+                                <strong>
+                                    Moving Charges
+                                </strong>
+
+                                <span>
+                                    Class 12 • Physics
+                                </span>
+
+                            </div>
+
+
+                            <div class="test-students">
+                                38 students
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <a
+                        href="admin-tests.html"
+                        class="create-test-button"
+                    >
+                        + Create New Test
+                    </a>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- =================================
+                 QUICK ACTIONS
+            ================================== -->
+
+            <section class="quick-actions-section">
+
+
+                <div class="section-heading">
+
+                    <span>
+                        SHORTCUTS
+                    </span>
+
+                    <h2>
+                        Quick Actions
+                    </h2>
+
+                </div>
+
+
+                <div class="quick-actions">
+
+
+                    <a
+                        href="students.html"
+                        class="quick-action"
+                    >
+
+                        <div class="quick-icon">
+                            ♙
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Add Student
+                            </strong>
+
+                            <span>
+                                Register a new student
+                            </span>
+
+                        </div>
+
+                        <span class="quick-arrow">
+                            →
+                        </span>
+
+                    </a>
+
+
+
+                    <a
+                        href="admin-notes.html"
+                        class="quick-action"
+                    >
+
+                        <div class="quick-icon">
+                            ▤
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Upload Notes
+                            </strong>
+
+                            <span>
+                                Add new study material
+                            </span>
+
+                        </div>
+
+                        <span class="quick-arrow">
+                            →
+                        </span>
+
+                    </a>
+
+
+
+                    <a
+                        href="admin-tests.html"
+                        class="quick-action"
+                    >
+
+                        <div class="quick-icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Create Test
+                            </strong>
+
+                            <span>
+                                Add a new assessment
+                            </span>
+
+                        </div>
+
+                        <span class="quick-arrow">
+                            →
+                        </span>
+
+                    </a>
+
+
+
+                    <a
+                        href="admin-updates.html"
+                        class="quick-action"
+                    >
+
+                        <div class="quick-icon">
+                            !
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Post Update
+                            </strong>
+
+                            <span>
+                                Send an announcement
+                            </span>
+
+                        </div>
+
+                        <span class="quick-arrow">
+                            →
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- Admin JavaScript -->
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

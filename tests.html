@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Physics Tests | Mind Student Education"
+    >
+
+    <title>Tests | Mind Student Education</title>
+
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Tests CSS -->
+
+    <link
+        rel="stylesheet"
+        href="tests.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- Brand -->
+
+        <a
+            href="index.html"
+            class="sidebar-brand"
+        >
+
+            <img
+                src="logo.png"
+                alt="Mind Student Education"
+            >
+
+
+            <div>
+
+                <strong>
+                    MIND
+                </strong>
+
+                <span>
+                    STUDENT EDUCATION
+                </span>
+
+            </div>
+
+        </a>
+
+
+
+        <!-- Navigation -->
+
+        <nav class="sidebar-nav">
+
+
+            <div class="nav-section">
+
+                <span class="nav-title">
+                    MAIN
+                </span>
+
+
+                <a
+                    href="dashboard.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        ▦
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="notes.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        ▤
+                    </span>
+
+                    <span>
+                        Notes
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="tests.html"
+                    class="nav-item active"
+                >
+
+                    <span class="nav-icon">
+                        ✓
+                    </span>
+
+                    <span>
+                        Tests
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="results.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        ↗
+                    </span>
+
+                    <span>
+                        Results
+                    </span>
+
+                </a>
+
+            </div>
+
+
+
+            <div class="nav-section">
+
+                <span class="nav-title">
+                    PERSONAL
+                </span>
+
+
+                <a
+                    href="portfolio.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        ◉
+                    </span>
+
+                    <span>
+                        My Portfolio
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="updates.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        !
+                    </span>
+
+                    <span>
+                        Updates
+                    </span>
+
+                    <span class="notification-dot"></span>
+
+                </a>
+
+            </div>
+
+        </nav>
+
+
+
+        <!-- Sidebar Bottom -->
+
+        <div class="sidebar-bottom">
+
+
+            <a
+                href="profile.html"
+                class="nav-item"
+            >
+
+                <span class="nav-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+            <a
+                href="index.html"
+                class="nav-item logout"
+            >
+
+                <span class="nav-icon">
+                    ←
+                </span>
+
+                <span>
+                    Logout
+                </span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================
+             TOP BAR
+        ================================== -->
+
+        <header class="topbar">
+
+
+            <button
+                class="mobile-menu"
+                aria-label="Open navigation"
+            >
+                ☰
+            </button>
+
+
+            <div class="topbar-title">
+
+                <span>
+                    STUDENT PORTAL
+                </span>
+
+            </div>
+
+
+            <div class="topbar-actions">
+
+
+                <!-- Notifications -->
+
+                <button
+                    class="notification-button"
+                    aria-label="Notifications"
+                >
+
+                    🔔
+
+                    <span class="notification-count">
+                        2
+                    </span>
+
+                </button>
+
+
+                <!-- Student -->
+
+                <div class="student-profile">
+
+
+                    <div class="student-avatar">
+                        R
+                    </div>
+
+
+                    <div class="student-info">
+
+                        <strong>
+                            Rahul Sharma
+                        </strong>
+
+                        <span>
+                            Class 12 • Physics
+                        </span>
+
+                    </div>
+
+
+                    <span class="profile-arrow">
+                        ▾
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================
+             CONTENT
+        ================================== -->
+
+        <div class="content">
+
+
+            <!-- =================================
+                 PAGE HEADER
+            ================================== -->
+
+            <section class="page-header">
+
+
+                <div>
+
+                    <span class="page-label">
+                        ASSESSMENTS
+                    </span>
+
+
+                    <h1>
+                        Physics Tests
+                    </h1>
+
+
+                    <p>
+                        Test your understanding, challenge yourself
+                        and track your performance.
+                    </p>
+
+                </div>
+
+
+                <div class="test-summary">
+
+                    <div>
+
+                        <strong>
+                            12
+                        </strong>
+
+                        <span>
+                            COMPLETED
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            2
+                        </strong>
+
+                        <span>
+                            UPCOMING
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 TEST FILTERS
+            ================================== -->
+
+            <section class="test-toolbar">
+
+
+                <div class="test-tabs">
+
+                    <button
+                        class="test-tab active"
+                        data-filter="all"
+                    >
+                        All Tests
+                    </button>
+
+
+                    <button
+                        class="test-tab"
+                        data-filter="upcoming"
+                    >
+                        Upcoming
+                    </button>
+
+
+                    <button
+                        class="test-tab"
+                        data-filter="available"
+                    >
+                        Available
+                    </button>
+
+
+                    <button
+                        class="test-tab"
+                        data-filter="completed"
+                    >
+                        Completed
+                    </button>
+
+                </div>
+
+
+                <div class="test-search">
+
+                    <span>
+                        🔍
+                    </span>
+
+                    <input
+                        type="search"
+                        id="testSearch"
+                        placeholder="Search tests..."
+                        aria-label="Search tests"
+                    >
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 TEST LIST
+            ================================== -->
+
+            <section class="tests-list">
+
+
+                <!-- =================================
+                     UPCOMING TEST
+                ================================== -->
+
+                <article
+                    class="test-card"
+                    data-status="upcoming"
+                    data-title="current electricity"
+                >
+
+
+                    <div class="test-card-icon physics">
+                        P
+                    </div>
+
+
+                    <div class="test-card-main">
+
+
+                        <div class="test-card-heading">
+
+                            <span class="test-subject">
+                                PHYSICS
+                            </span>
+
+                            <span class="status upcoming">
+                                UPCOMING
+                            </span>
+
+                        </div>
+
+
+                        <h2>
+                            Current Electricity
+                        </h2>
+
+
+                        <p>
+                            Current, resistance, circuits,
+                            Kirchhoff's laws and cells.
+                        </p>
+
+
+                        <div class="test-meta">
+
+                            <span>
+                                ◷ 30 Minutes
+                            </span>
+
+                            <span>
+                                ✦ 20 Questions
+                            </span>
+
+                            <span>
+                                ⬢ 20 Marks
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="test-card-side">
+
+
+                        <div class="test-date">
+
+                            <span>
+                                AVAILABLE
+                            </span>
+
+                            <strong>
+                                24 AUG
+                            </strong>
+
+                        </div>
+
+
+                        <button
+                            class="test-button disabled"
+                            disabled
+                        >
+                            Not Available
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =================================
+                     AVAILABLE TEST
+                ================================== -->
+
+                <article
+                    class="test-card"
+                    data-status="available"
+                    data-title="electrostatics"
+                >
+
+
+                    <div class="test-card-icon physics">
+                        P
+                    </div>
+
+
+                    <div class="test-card-main">
+
+
+                        <div class="test-card-heading">
+
+                            <span class="test-subject">
+                                PHYSICS
+                            </span>
+
+                            <span class="status available">
+                                AVAILABLE
+                            </span>
+
+                        </div>
+
+
+                        <h2>
+                            Electrostatics
+                        </h2>
+
+
+                        <p>
+                            Electric charges, electric field,
+                            potential and capacitance.
+                        </p>
+
+
+                        <div class="test-meta">
+
+                            <span>
+                                ◷ 40 Minutes
+                            </span>
+
+                            <span>
+                                ✦ 25 Questions
+                            </span>
+
+                            <span>
+                                ⬢ 25 Marks
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="test-card-side">
+
+
+                        <div class="test-date">
+
+                            <span>
+                                AVAILABLE NOW
+                            </span>
+
+                            <strong>
+                                TODAY
+                            </strong>
+
+                        </div>
+
+
+                        <a
+                            href="test.html"
+                            class="test-button"
+                        >
+                            Start Test →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =================================
+                     COMPLETED TEST
+                ================================== -->
+
+                <article
+                    class="test-card completed-card"
+                    data-status="completed"
+                    data-title="units and measurements"
+                >
+
+
+                    <div class="test-card-icon physics">
+                        P
+                    </div>
+
+
+                    <div class="test-card-main">
+
+
+                        <div class="test-card-heading">
+
+                            <span class="test-subject">
+                                PHYSICS
+                            </span>
+
+                            <span class="status completed">
+                                COMPLETED
+                            </span>
+
+                        </div>
+
+
+                        <h2>
+                            Units & Measurements
+                        </h2>
+
+
+                        <p>
+                            Dimensions, significant figures,
+                            errors and measurements.
+                        </p>
+
+
+                        <div class="test-meta">
+
+                            <span>
+                                ◷ 25 Minutes
+                            </span>
+
+                            <span>
+                                ✦ 15 Questions
+                            </span>
+
+                            <span>
+                                ⬢ 15 Marks
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="test-card-side">
+
+
+                        <div class="score">
+
+                            <span>
+                                YOUR SCORE
+                            </span>
+
+                            <strong>
+                                91%
+                            </strong>
+
+                        </div>
+
+
+                        <a
+                            href="results.html"
+                            class="test-button secondary"
+                        >
+                            View Result →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =================================
+                     COMPLETED TEST
+                ================================== -->
+
+                <article
+                    class="test-card completed-card"
+                    data-status="completed"
+                    data-title="kinematics"
+                >
+
+
+                    <div class="test-card-icon physics">
+                        P
+                    </div>
+
+
+                    <div class="test-card-main">
+
+
+                        <div class="test-card-heading">
+
+                            <span class="test-subject">
+                                PHYSICS
+                            </span>
+
+                            <span class="status completed">
+                                COMPLETED
+                            </span>
+
+                        </div>
+
+
+                        <h2>
+                            Kinematics
+                        </h2>
+
+
+                        <p>
+                            Motion in one and two dimensions,
+                            velocity and acceleration.
+                        </p>
+
+
+                        <div class="test-meta">
+
+                            <span>
+                                ◷ 30 Minutes
+                            </span>
+
+                            <span>
+                                ✦ 20 Questions
+                            </span>
+
+                            <span>
+                                ⬢ 20 Marks
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="test-card-side">
+
+
+                        <div class="score">
+
+                            <span>
+                                YOUR SCORE
+                            </span>
+
+                            <strong>
+                                88%
+                            </strong>
+
+                        </div>
+
+
+                        <a
+                            href="results.html"
+                            class="test-button secondary"
+                        >
+                            View Result →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =================================
+                     NO RESULTS
+                ================================== -->
+
+                <div
+                    class="no-tests"
+                    id="noTests"
+                >
+
+                    <div>
+                        ⌕
+                    </div>
+
+                    <strong>
+                        No tests found
+                    </strong>
+
+                    <p>
+                        Try a different search or filter.
+                    </p>
+
+                </div>
+
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- Tests JavaScript -->
+
+<script src="tests.js"></script>
+
+</body>
+
+</html>

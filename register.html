@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Register as a student at Mind Student Education."
+    >
+
+    <title>Student Registration | Mind Student Education</title>
+
+
+    <!-- Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Registration CSS -->
+
+    <link
+        rel="stylesheet"
+        href="register.css"
+    >
+
+</head>
+
+
+<body>
+
+<main class="register-page">
+
+
+    <!-- =================================
+         LEFT BRAND
+    ================================== -->
+
+    <section class="register-brand">
+
+
+        <a
+            href="index.html"
+            class="brand"
+        >
+
+            <img
+                src="logo.png"
+                alt="Mind Student Education"
+            >
+
+
+            <div class="brand-name">
+
+                <strong>
+                    MIND
+                </strong>
+
+                <span>
+                    STUDENT EDUCATION
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <div class="brand-content">
+
+            <div class="eyebrow">
+                MIND STUDENT EDUCATION
+            </div>
+
+
+            <h1>
+                START YOUR
+                <span>JOURNEY.</span>
+            </h1>
+
+
+            <p>
+                Create your student account and get access
+                to study materials, tests, results and your
+                personal learning portfolio.
+            </p>
+
+        </div>
+
+
+        <div class="brand-footer">
+
+            <span>
+                LEARN.
+            </span>
+
+            <span>
+                UNDERSTAND.
+            </span>
+
+            <span>
+                MASTER.
+            </span>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================
+         REGISTRATION SECTION
+    ================================== -->
+
+    <section class="register-section">
+
+
+        <div class="register-container">
+
+
+            <!-- Mobile brand -->
+
+            <div class="mobile-brand">
+
+                <img
+                    src="logo.png"
+                    alt="Mind Student Education"
+                >
+
+                <span>
+                    MIND STUDENT EDUCATION
+                </span>
+
+            </div>
+
+
+
+            <!-- Heading -->
+
+            <div class="register-heading">
+
+                <div class="section-label">
+                    STUDENT REGISTRATION
+                </div>
+
+
+                <h2>
+                    Create your account.
+                </h2>
+
+
+                <p>
+                    Enter your details to get started.
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================
+                 REGISTRATION FORM
+            ================================== -->
+
+            <form
+                class="register-form"
+                id="registerForm"
+            >
+
+
+                <!-- Full Name -->
+
+                <div class="form-group">
+
+                    <label for="full-name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="full-name"
+                        name="full-name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+
+                <!-- Email + Phone -->
+
+                <div class="form-row">
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="your@email.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter phone number"
+                            autocomplete="tel"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Class -->
+
+                <div class="form-group">
+
+                    <label for="class">
+                        Class
+                    </label>
+
+                    <select
+                        id="class"
+                        name="class"
+                        required
+                    >
+
+                        <option
+                            value=""
+                            selected
+                            disabled
+                        >
+                            Select class
+                        </option>
+
+                        <option value="8">
+                            Class 8
+                        </option>
+
+                        <option value="9">
+                            Class 9
+                        </option>
+
+                        <option value="10">
+                            Class 10
+                        </option>
+
+                        <option value="11">
+                            Class 11
+                        </option>
+
+                        <option value="12">
+                            Class 12
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- Password -->
+
+                <div class="form-group">
+
+                    <label for="password">
+                        Create Password
+                    </label>
+
+
+                    <div class="password-input">
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="passwordToggle"
+                        >
+                            Show
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Confirm Password -->
+
+                <div class="form-group">
+
+                    <label for="confirm-password">
+                        Confirm Password
+                    </label>
+
+
+                    <div class="password-input">
+
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            name="confirm-password"
+                            placeholder="Confirm your password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            id="confirmPasswordToggle"
+                        >
+                            Show
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Terms -->
+
+                <label class="terms">
+
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        name="terms"
+                        required
+                    >
+
+                    <span>
+
+                        I agree to the
+                        <a href="#">
+                            terms and conditions
+                        </a>
+                        of Mind Student Education.
+
+                    </span>
+
+                </label>
+
+
+
+                <!-- Submit -->
+
+                <button
+                    type="submit"
+                    class="register-submit"
+                >
+
+                    Create Account
+
+                    <span>
+                        →
+                    </span>
+
+                </button>
+
+            </form>
+
+
+
+            <!-- Already have account -->
+
+            <div class="login-link">
+
+                <span>
+                    Already have an account?
+                </span>
+
+                <a href="login.html">
+                    Sign in
+                </a>
+
+            </div>
+
+
+
+            <!-- Back home -->
+
+            <a
+                href="index.html"
+                class="back-home"
+            >
+                ← Back to Mind Student Education
+            </a>
+
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- JavaScript -->
+
+<script src="register.js"></script>
+
+</body>
+
+</html>

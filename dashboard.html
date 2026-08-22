@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Student Dashboard | Mind Student Education"
+    >
+
+    <title>Dashboard | Mind Student Education</title>
+
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Dashboard CSS -->
+
+    <link
+        rel="stylesheet"
+        href="dashboard.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- Brand -->
+
+        <a
+            href="index.html"
+            class="sidebar-brand"
+        >
+
+            <img
+                src="logo.jpg"
+                alt="Mind Student Education"
+            >
+
+
+            <div>
+
+                <strong>
+                    MIND
+                </strong>
+
+                <span>
+                    STUDENT EDUCATION
+                </span>
+
+            </div>
+
+        </a>
+
+
+
+        <!-- Navigation -->
+
+        <nav class="sidebar-nav">
+
+
+            <div class="nav-section">
+
+                <span class="nav-title">
+                    MAIN
+                </span>
+
+
+                <a
+                    href="dashboard.html"
+                    class="nav-item active"
+                >
+
+                    <span class="nav-icon">
+                        ▦
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="notes.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        ▤
+                    </span>
+
+                    <span>
+                        Notes
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="tests.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        ✓
+                    </span>
+
+                    <span>
+                        Tests
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="results.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        ↗
+                    </span>
+
+                    <span>
+                        Results
+                    </span>
+
+                </a>
+
+            </div>
+
+
+
+            <div class="nav-section">
+
+                <span class="nav-title">
+                    PERSONAL
+                </span>
+
+
+                <a
+                    href="portfolio.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        ◉
+                    </span>
+
+                    <span>
+                        My Portfolio
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="updates.html"
+                    class="nav-item"
+                >
+
+                    <span class="nav-icon">
+                        !
+                    </span>
+
+                    <span>
+                        Updates
+                    </span>
+
+                    <span class="notification-dot"></span>
+
+                </a>
+
+            </div>
+
+        </nav>
+
+
+
+        <!-- Sidebar Bottom -->
+
+        <div class="sidebar-bottom">
+
+
+            <a
+                href="profile.html"
+                class="nav-item"
+            >
+
+                <span class="nav-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+            <a
+                href="index.html"
+                class="nav-item logout"
+            >
+
+                <span class="nav-icon">
+                    ←
+                </span>
+
+                <span>
+                    Logout
+                </span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================
+             TOP BAR
+        ================================== -->
+
+        <header class="topbar">
+
+
+            <button
+                class="mobile-menu"
+                aria-label="Open navigation"
+            >
+                ☰
+            </button>
+
+
+            <div class="topbar-title">
+
+                <span>
+                    STUDENT PORTAL
+                </span>
+
+            </div>
+
+
+            <div class="topbar-actions">
+
+
+                <!-- Notifications -->
+
+                <button
+                    class="notification-button"
+                    aria-label="Notifications"
+                >
+
+                    🔔
+
+                    <span class="notification-count">
+                        2
+                    </span>
+
+                </button>
+
+
+                <!-- Student -->
+
+                <div class="student-profile">
+
+
+                    <div class="student-avatar">
+                        R
+                    </div>
+
+
+                    <div class="student-info">
+
+                        <strong>
+                            Rahul Sharma
+                        </strong>
+
+                        <span>
+                            Class 12
+                        </span>
+
+                    </div>
+
+
+                    <span class="profile-arrow">
+                        ▾
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================
+             CONTENT
+        ================================== -->
+
+        <div class="content">
+
+
+            <!-- =================================
+                 WELCOME
+            ================================== -->
+
+            <section class="welcome-section">
+
+
+                <div>
+
+                    <span class="welcome-label">
+                        STUDENT DASHBOARD
+                    </span>
+
+
+                    <h1>
+                        Good evening,
+                        <span>
+                            Rahul.
+                        </span>
+                    </h1>
+
+
+                    <p>
+                        Here's an overview of your learning
+                        progress and what's coming up.
+                    </p>
+
+                </div>
+
+
+                <div class="date-display">
+
+                    <span>
+                        TODAY
+                    </span>
+
+                    <strong>
+                        21 AUG 2026
+                    </strong>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 OVERVIEW
+            ================================== -->
+
+            <section class="overview-grid">
+
+
+                <article class="overview-card">
+
+                    <div class="overview-top">
+
+                        <span>
+                            AVERAGE SCORE
+                        </span>
+
+                        <div class="overview-icon">
+                            %
+                        </div>
+
+                    </div>
+
+
+                    <div class="overview-value">
+                        82<span>%</span>
+                    </div>
+
+
+                    <div class="overview-footer">
+
+                        <span class="positive">
+                            ↑ 6.4%
+                        </span>
+
+                        <span>
+                            from last month
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <article class="overview-card">
+
+                    <div class="overview-top">
+
+                        <span>
+                            TESTS COMPLETED
+                        </span>
+
+                        <div class="overview-icon">
+                            ✓
+                        </div>
+
+                    </div>
+
+
+                    <div class="overview-value">
+                        12
+                    </div>
+
+
+                    <div class="overview-footer">
+
+                        <span>
+                            3
+                        </span>
+
+                        <span>
+                            tests this month
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <article class="overview-card">
+
+                    <div class="overview-top">
+
+                        <span>
+                            BEST SCORE
+                        </span>
+
+                        <div class="overview-icon">
+                            ★
+                        </div>
+
+                    </div>
+
+
+                    <div class="overview-value">
+                        94<span>%</span>
+                    </div>
+
+
+                    <div class="overview-footer">
+
+                        <span class="positive">
+                            Personal best
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <article class="overview-card">
+
+                    <div class="overview-top">
+
+                        <span>
+                            CLASS RANK
+                        </span>
+
+                        <div class="overview-icon">
+                            #
+                        </div>
+
+                    </div>
+
+
+                    <div class="overview-value">
+                        07
+                    </div>
+
+
+                    <div class="overview-footer">
+
+                        <span>
+                            out of 42
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- =================================
+                 DASHBOARD GRID
+            ================================== -->
+
+            <div class="dashboard-grid">
+
+
+                <!-- =================================
+                     UPCOMING TESTS
+                ================================== -->
+
+                <section class="dashboard-card upcoming-tests">
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span class="card-label">
+                                ASSESSMENTS
+                            </span>
+
+                            <h2>
+                                Upcoming Tests
+                            </h2>
+
+                        </div>
+
+                        <a href="tests.html">
+                            View all →
+                        </a>
+
+                    </div>
+
+
+                    <!-- Physics Test -->
+
+                    <article class="test-item">
+
+                        <div class="test-subject physics">
+                            P
+                        </div>
+
+                        <div class="test-details">
+
+                            <strong>
+                                Physics
+                            </strong>
+
+                            <span>
+                                Current Electricity
+                            </span>
+
+                        </div>
+
+                        <div class="test-date">
+
+                            <strong>
+                                24
+                            </strong>
+
+                            <span>
+                                AUG
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="tests.html"
+                            class="test-action"
+                        >
+                            View
+                        </a>
+
+                    </article>
+
+
+                    <!-- Physics Test -->
+
+                    <article class="test-item">
+
+                        <div class="test-subject physics">
+                            P
+                        </div>
+
+                        <div class="test-details">
+
+                            <strong>
+                                Physics
+                            </strong>
+
+                            <span>
+                                Electrostatics
+                            </span>
+
+                        </div>
+
+                        <div class="test-date">
+
+                            <strong>
+                                30
+                            </strong>
+
+                            <span>
+                                AUG
+                            </span>
+
+                        </div>
+
+                        <a
+                            href="tests.html"
+                            class="test-action"
+                        >
+                            View
+                        </a>
+
+                    </article>
+
+                </section>
+
+
+
+                <!-- =================================
+                     RECENT ACTIVITY
+                ================================== -->
+
+                <div class="activity-list">
+
+                    <div class="activity-item">
+
+                        <div class="activity-icon completed">
+                            ✓
+                        </div>
+
+                        <div class="activity-details">
+
+                            <strong>
+                                Physics Test completed
+                            </strong>
+
+                            <span>
+                                You scored 88%
+                            </span>
+
+                        </div>
+
+                        <time>
+                            2h ago
+                        </time>
+
+                    </div>
+
+
+                    <div class="activity-item">
+
+                        <div class="activity-icon new">
+                            +
+                        </div>
+
+                        <div class="activity-details">
+
+                            <strong>
+                                New Physics study material
+                            </strong>
+
+                            <span>
+                                Current Electricity notes added
+                            </span>
+
+                        </div>
+
+                        <time>
+                            5h ago
+                        </time>
+
+                    </div>
+
+
+                    <div class="activity-item">
+
+                        <div class="activity-icon result">
+                            ↗
+                        </div>
+
+                        <div class="activity-details">
+
+                            <strong>
+                                Physics result published
+                            </strong>
+
+                            <span>
+                                You scored 91%
+                            </span>
+
+                        </div>
+
+                        <time>
+                            Yesterday
+                        </time>
+
+                    </div>
+
+
+                    <div class="activity-item">
+
+                        <div class="activity-icon update">
+                            !
+                        </div>
+
+                        <div class="activity-details">
+
+                            <strong>
+                                New Physics announcement
+                            </strong>
+
+                            <span>
+                                Important class update
+                            </span>
+
+                        </div>
+
+                        <time>
+                            2 days ago
+                        </time>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 SUBJECT PROGRESS
+            ================================== -->
+
+            <div class="progress-content">
+
+                <div class="progress-subject">
+
+                    <div class="subject-info">
+
+                        <strong>
+                            Physics
+                        </strong>
+
+                        <span>
+                            84%
+                        </span>
+
+                    </div>
+
+                    <div class="progress-bar">
+
+                        <div
+                            class="progress-fill"
+                            style="width: 84%;"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="dashboard.js"></script>
+
+</body>
+
+</html>

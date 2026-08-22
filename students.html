@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Student Management | Mind Student Education"
+    >
+
+    <title>Students | Mind Student Education</title>
+
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- Students CSS -->
+
+    <link
+        rel="stylesheet"
+        href="students.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="admin-layout">
+
+
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
+
+    <aside class="admin-sidebar">
+
+
+        <!-- Brand -->
+
+        <a
+            href="admin.html"
+            class="admin-brand"
+        >
+
+            <img
+                src="logo.jpg"
+                alt="Mind Student Education"
+            >
+
+
+            <div>
+
+                <strong>
+                    MIND
+                </strong>
+
+                <span>
+                    STUDENT EDUCATION
+                </span>
+
+            </div>
+
+        </a>
+
+
+
+        <div class="admin-label">
+            ADMINISTRATION
+        </div>
+
+
+
+        <!-- Navigation -->
+
+        <nav class="admin-nav">
+
+
+            <a
+                href="admin.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    ▦
+                </span>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a
+                href="students.html"
+                class="admin-nav-item active"
+            >
+
+                <span class="nav-icon">
+                    ♙
+                </span>
+
+                <span>
+                    Students
+                </span>
+
+            </a>
+
+
+            <a
+                href="admin-notes.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    ▤
+                </span>
+
+                <span>
+                    Notes
+                </span>
+
+            </a>
+
+
+            <a
+                href="admin-tests.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    ✓
+                </span>
+
+                <span>
+                    Tests
+                </span>
+
+            </a>
+
+
+            <a
+                href="admin-results.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    ↗
+                </span>
+
+                <span>
+                    Results
+                </span>
+
+            </a>
+
+
+            <a
+                href="payments.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    ₹
+                </span>
+
+                <span>
+                    Payments
+                </span>
+
+                <span class="nav-badge">
+                    4
+                </span>
+
+            </a>
+
+
+            <a
+                href="admin-updates.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    !
+                </span>
+
+                <span>
+                    Updates
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+
+        <!-- Bottom -->
+
+        <div class="admin-sidebar-bottom">
+
+
+            <a
+                href="admin-settings.html"
+                class="admin-nav-item"
+            >
+
+                <span class="nav-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+
+            <a
+                href="login.html"
+                class="admin-nav-item logout"
+            >
+
+                <span class="nav-icon">
+                    ←
+                </span>
+
+                <span>
+                    Logout
+                </span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================
+         MAIN
+    ====================================== -->
+
+    <main class="admin-main">
+
+
+        <!-- =================================
+             TOPBAR
+        ================================== -->
+
+        <header class="admin-topbar">
+
+
+            <button
+                class="admin-mobile-menu"
+                id="adminMobileMenu"
+                aria-label="Open navigation"
+            >
+                ☰
+            </button>
+
+
+            <div class="admin-page-title">
+
+                <span>
+                    ADMIN PANEL
+                </span>
+
+            </div>
+
+
+            <div class="admin-topbar-right">
+
+
+                <button
+                    class="admin-notification"
+                    id="notificationButton"
+                    aria-label="Notifications"
+                >
+
+                    🔔
+
+                    <span>
+                        4
+                    </span>
+
+                </button>
+
+
+                <div class="admin-profile">
+
+                    <div class="admin-avatar">
+                        S
+                    </div>
+
+
+                    <div class="admin-profile-info">
+
+                        <strong>
+                            Sir
+                        </strong>
+
+                        <span>
+                            Administrator
+                        </span>
+
+                    </div>
+
+
+                    <span class="profile-arrow">
+                        ▾
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================
+             CONTENT
+        ================================== -->
+
+        <div class="admin-content">
+
+
+            <!-- =================================
+                 PAGE HEADER
+            ================================== -->
+
+            <section class="students-header">
+
+
+                <div>
+
+                    <span class="page-label">
+                        STUDENT MANAGEMENT
+                    </span>
+
+
+                    <h1>
+                        Students
+                    </h1>
+
+
+                    <p>
+                        Manage your students, view their
+                        academic progress and track payments.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="add-student-button"
+                    id="addStudentButton"
+                >
+
+                    <span>
+                        +
+                    </span>
+
+                    Add Student
+
+                </button>
+
+            </section>
+
+
+
+            <!-- =================================
+                 STAT CARDS
+            ================================== -->
+
+            <section class="student-stats">
+
+
+                <div class="student-stat">
+
+                    <span>
+                        TOTAL STUDENTS
+                    </span>
+
+                    <strong>
+                        42
+                    </strong>
+
+                </div>
+
+
+                <div class="student-stat">
+
+                    <span>
+                        CLASS 12
+                    </span>
+
+                    <strong>
+                        38
+                    </strong>
+
+                </div>
+
+
+                <div class="student-stat">
+
+                    <span>
+                        CLASS 11
+                    </span>
+
+                    <strong>
+                        4
+                    </strong>
+
+                </div>
+
+
+                <div class="student-stat warning">
+
+                    <span>
+                        PAYMENT DUE
+                    </span>
+
+                    <strong>
+                        4
+                    </strong>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 STUDENT MANAGEMENT CARD
+            ================================== -->
+
+            <section class="students-card">
+
+
+                <!-- Toolbar -->
+
+                <div class="students-toolbar">
+
+
+                    <div class="search-box">
+
+                        <span>
+                            🔍
+                        </span>
+
+                        <input
+                            type="search"
+                            id="studentSearch"
+                            placeholder="Search students by name or ID..."
+                        >
+
+                    </div>
+
+
+                    <div class="filter-group">
+
+
+                        <select
+                            id="classFilter"
+                        >
+
+                            <option value="all">
+                                All Classes
+                            </option>
+
+                            <option value="12">
+                                Class 12
+                            </option>
+
+                            <option value="11">
+                                Class 11
+                            </option>
+
+                        </select>
+
+
+                        <select
+                            id="statusFilter"
+                        >
+
+                            <option value="all">
+                                All Status
+                            </option>
+
+                            <option value="active">
+                                Active
+                            </option>
+
+                            <option value="new">
+                                New
+                            </option>
+
+                            <option value="inactive">
+                                Inactive
+                            </option>
+
+                        </select>
+
+
+                        <select
+                            id="paymentFilter"
+                        >
+
+                            <option value="all">
+                                All Payments
+                            </option>
+
+                            <option value="paid">
+                                Paid
+                            </option>
+
+                            <option value="pending">
+                                Pending
+                            </option>
+
+                            <option value="overdue">
+                                Overdue
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Table -->
+
+                <div class="students-table-wrapper">
+
+
+                    <table class="students-table">
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    STUDENT
+                                </th>
+
+                                <th>
+                                    CLASS
+                                </th>
+
+                                <th>
+                                    PHONE
+                                </th>
+
+                                <th>
+                                    TEST AVG.
+                                </th>
+
+                                <th>
+                                    PAYMENT
+                                </th>
+
+                                <th>
+                                    STATUS
+                                </th>
+
+                                <th>
+                                    ACTION
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="studentsTableBody">
+
+
+                            <!-- =================================
+                                 STUDENT 1
+                            ================================== -->
+
+                            <tr
+                                class="student-row"
+                                data-name="Rahul Sharma"
+                                data-id="MSE-12047"
+                                data-class="12"
+                                data-status="active"
+                                data-payment="paid"
+                            >
+
+                                <td>
+
+                                    <div class="student-cell">
+
+                                        <div class="student-avatar">
+                                            R
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Rahul Sharma
+                                            </strong>
+
+                                            <span>
+                                                MSE-12047
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    12
+                                </td>
+
+
+                                <td>
+                                    +91 98765 43210
+                                </td>
+
+
+                                <td>
+
+                                    <strong class="score-good">
+                                        92%
+                                    </strong>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="payment-status paid">
+                                        Paid
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="student-status active">
+                                        Active
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <a
+                                        href="student-profile.html?id=MSE-12047"
+                                        class="view-button"
+                                    >
+                                        View
+                                    </a>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- =================================
+                                 STUDENT 2
+                            ================================== -->
+
+                            <tr
+                                class="student-row"
+                                data-name="Ankit Das"
+                                data-id="MSE-12046"
+                                data-class="12"
+                                data-status="active"
+                                data-payment="pending"
+                            >
+
+                                <td>
+
+                                    <div class="student-cell">
+
+                                        <div class="student-avatar">
+                                            A
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Ankit Das
+                                            </strong>
+
+                                            <span>
+                                                MSE-12046
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    12
+                                </td>
+
+
+                                <td>
+                                    +91 98321 45678
+                                </td>
+
+
+                                <td>
+
+                                    <strong class="score-average">
+                                        78%
+                                    </strong>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="payment-status pending">
+                                        Pending
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="student-status active">
+                                        Active
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <a
+                                        href="student-profile.html?id=MSE-12046"
+                                        class="view-button"
+                                    >
+                                        View
+                                    </a>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- =================================
+                                 STUDENT 3
+                            ================================== -->
+
+                            <tr
+                                class="student-row"
+                                data-name="Arjun Roy"
+                                data-id="MSE-12045"
+                                data-class="12"
+                                data-status="new"
+                                data-payment="paid"
+                            >
+
+                                <td>
+
+                                    <div class="student-cell">
+
+                                        <div class="student-avatar">
+                                            A
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Arjun Roy
+                                            </strong>
+
+                                            <span>
+                                                MSE-12045
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    12
+                                </td>
+
+
+                                <td>
+                                    +91 97481 22345
+                                </td>
+
+
+                                <td>
+
+                                    <strong class="score-average">
+                                        81%
+                                    </strong>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="payment-status paid">
+                                        Paid
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="student-status new">
+                                        New
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <a
+                                        href="student-profile.html?id=MSE-12045"
+                                        class="view-button"
+                                    >
+                                        View
+                                    </a>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- =================================
+                                 STUDENT 4
+                            ================================== -->
+
+                            <tr
+                                class="student-row"
+                                data-name="Sneha Das"
+                                data-id="MSE-12044"
+                                data-class="12"
+                                data-status="active"
+                                data-payment="overdue"
+                            >
+
+                                <td>
+
+                                    <div class="student-cell">
+
+                                        <div class="student-avatar">
+                                            S
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Sneha Das
+                                            </strong>
+
+                                            <span>
+                                                MSE-12044
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    12
+                                </td>
+
+
+                                <td>
+                                    +91 98745 61234
+                                </td>
+
+
+                                <td>
+
+                                    <strong class="score-good">
+                                        88%
+                                    </strong>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="payment-status overdue">
+                                        Overdue
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="student-status active">
+                                        Active
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <a
+                                        href="student-profile.html?id=MSE-12044"
+                                        class="view-button"
+                                    >
+                                        View
+                                    </a>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- =================================
+                                 STUDENT 5
+                            ================================== -->
+
+                            <tr
+                                class="student-row"
+                                data-name="Rohan Gupta"
+                                data-id="MSE-12043"
+                                data-class="12"
+                                data-status="active"
+                                data-payment="paid"
+                            >
+
+                                <td>
+
+                                    <div class="student-cell">
+
+                                        <div class="student-avatar">
+                                            R
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Rohan Gupta
+                                            </strong>
+
+                                            <span>
+                                                MSE-12043
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    12
+                                </td>
+
+
+                                <td>
+                                    +91 98300 78123
+                                </td>
+
+
+                                <td>
+
+                                    <strong class="score-good">
+                                        94%
+                                    </strong>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="payment-status paid">
+                                        Paid
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="student-status active">
+                                        Active
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <a
+                                        href="student-profile.html?id=MSE-12043"
+                                        class="view-button"
+                                    >
+                                        View
+                                    </a>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- =================================
+                                 STUDENT 6
+                            ================================== -->
+
+                            <tr
+                                class="student-row"
+                                data-name="Priya Roy"
+                                data-id="MSE-11004"
+                                data-class="11"
+                                data-status="active"
+                                data-payment="pending"
+                            >
+
+                                <td>
+
+                                    <div class="student-cell">
+
+                                        <div class="student-avatar">
+                                            P
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Priya Roy
+                                            </strong>
+
+                                            <span>
+                                                MSE-11004
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    11
+                                </td>
+
+
+                                <td>
+                                    +91 98309 44231
+                                </td>
+
+
+                                <td>
+
+                                    <strong class="score-average">
+                                        76%
+                                    </strong>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="payment-status pending">
+                                        Pending
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <span class="student-status active">
+                                        Active
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <a
+                                        href="student-profile.html?id=MSE-11004"
+                                        class="view-button"
+                                    >
+                                        View
+                                    </a>
+
+                                </td>
+
+                            </tr>
+
+
+
+                            <!-- =================================
+                                 NO RESULTS
+                            ================================== -->
+
+                            <tr
+                                id="noStudents"
+                                class="no-students"
+                            >
+
+                                <td colspan="7">
+
+                                    <div>
+
+                                        <span>
+                                            ⌕
+                                        </span>
+
+                                        <strong>
+                                            No students found
+                                        </strong>
+
+                                        <p>
+                                            Try changing your search
+                                            or filters.
+                                        </p>
+
+                                    </div>
+
+                                </td>
+
+                            </tr>
+
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+
+                <!-- =================================
+                     TABLE FOOTER
+                ================================== -->
+
+                <div class="students-footer">
+
+
+                    <span id="studentCount">
+                        Showing 6 of 42 students
+                    </span>
+
+
+                    <div class="pagination">
+
+                        <button
+                            class="page-button disabled"
+                            id="previousPage"
+                        >
+                            ←
+                        </button>
+
+                        <button
+                            class="page-button active"
+                        >
+                            1
+                        </button>
+
+                        <button
+                            class="page-button"
+                        >
+                            2
+                        </button>
+
+                        <button
+                            class="page-button"
+                        >
+                            3
+                        </button>
+
+                        <span>
+                            ...
+                        </span>
+
+                        <button
+                            class="page-button"
+                        >
+                            7
+                        </button>
+
+                        <button
+                            class="page-button"
+                            id="nextPage"
+                        >
+                            →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 INFO
+            ================================== -->
+
+            <section class="students-info">
+
+
+                <div class="info-icon">
+                    i
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        Student portfolios
+                    </strong>
+
+                    <p>
+                        Click "View" beside a student to access
+                        their academic portfolio, test history,
+                        results and payment records.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- Students JavaScript -->
+
+<script src="students.js"></script>
+
+</body>
+
+</html>
