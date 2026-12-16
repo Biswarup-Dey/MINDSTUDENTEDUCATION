@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }));
 
   const applyFilters = () => {
-    const q=($("#[data-table-search]")?.value || "").toLowerCase();
+    const q=( $("[data-table-search]")?.value || "").toLowerCase();
     const f=$("[data-table-filter]")?.value.toLowerCase() || "";
     $$(".ws-table tbody tr").forEach(row => {
       const status=row.querySelector(".ws-status")?.textContent.toLowerCase() || "";
