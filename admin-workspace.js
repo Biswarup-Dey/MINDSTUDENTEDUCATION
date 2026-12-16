@@ -46,7 +46,8 @@ document.addEventListener("DOMContentLoaded", () => {
     tr.innerHTML = cells.map((v,i) => i === cells.length-2 ? '<td><span class="ws-status '+(v==="Draft"?"draft":"")+'">'+esc(v)+'</span></td>' : '<td>'+esc(v)+'</td>').join("");
     tbody.prepend(tr);
   };
-  $$("[data-demo-form]").forEach(form => form.addEventListener("submit", e => {
+  if (formType && formType !== "students") read(formType).forEach(record => appendRow(formType, record));
+  $("[data-demo-form]").forEach(form => form.addEventListener("submit", e => {
     e.preventDefault();
     if (!form.reportValidity()) return;
     const fields = getFields(form);
