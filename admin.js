@@ -133,10 +133,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "click",
             () => {
 
-                alert(
-                    "Full activity management will be " +
-                    "available when the backend is connected."
-                );
+                window.location.href = "admin-results.html";
 
             }
         );
