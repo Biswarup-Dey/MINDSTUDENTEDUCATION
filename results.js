@@ -226,4 +226,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
+
+    const history = (() => { try { return JSON.parse(localStorage.getItem("mse:practice-results") || "[]"); } catch { return []; } })();
+    if (history.length) {
+        const host = document.querySelector(".recent-results");
+        if (host && !document.querySelector("#localPracticeHistory")) {
+            const section = document.createElement("section");
+            section.id = "localPracticeHistory";
+            section.className = "recent-results";
+            section.innerHTML = '<div class="card-header"><div><span class="card-label">LOCAL TEST HISTORY</span><h2>Recent practice attempts</h2></div></div>' +
+                history.slice().reverse().map(item => '<article class="result-row"><div class="result-icon">T</div><div class="result-info"><span>MOCK TEST</span><h3></h3><p></p></div><div class="result-date"><span>COMPLETED</span><strong></strong></div><div class="result-score"><strong></strong><span></span></div></article>').join("");
+            const rows = section.querySelectorAll(".result-row");
+            history.slice().reverse().forEach((item,i) => { const row=rows[i]; row.querySelector("h3").textContent=item.test; row.querySelector("p").textContent=(item.correct??0)+" correct · "+(item.wrong??0)+" wrong · "+(item.unanswered??0)+" skipped"; row.querySelector(".result-date strong").textContent=new Date(item.date).toLocaleDateString("en-IN"); row.querySelector(".result-score strong").textContent=(item.percent??(item.score/item.total*100)).toFixed(1)+"%"; row.querySelector(".result-score span").textContent=item.score+" / "+item.total; });
+            host.after(section);
+        }
+    }
+
 });
