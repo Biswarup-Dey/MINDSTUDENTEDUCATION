@@ -56,3 +56,19 @@ Then open `http://localhost:8000`.
 ## Project status
 
 Frontend feature expansion is in progress. Source-level link and feature checks have been performed, but a full browser-based, cross-device and accessibility test pass is still required before production deployment.
+
+## Source structure
+
+The HTML documents remain at the repository root intentionally. They are the site's stable page entry points, so existing navigation URLs and static hosting routes remain unchanged.
+
+- `assets/css/public/` — public landing-page styles.
+- `assets/css/auth/` — login and registration styles.
+- `assets/css/student/` — student dashboard, learning, notes, tests, results, profile and related styles.
+- `assets/css/admin/` — administration workspace and student-management styles.
+- `assets/js/core/` — shared site scripts.
+- `assets/js/auth/` — login and registration scripts.
+- `assets/js/student/` — student portal scripts.
+- `assets/js/admin/` — administration scripts.
+- `assets/images/` — institute logo and teacher portrait.
+
+Keep HTML page links root-relative (for example, `dashboard.html`). Asset references in the HTML point into the relevant `assets/` subfolders.
